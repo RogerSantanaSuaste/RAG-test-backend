@@ -1,0 +1,2 @@
+Dentro de estos documentos, se le darán guías a seguir al agente para que este pueda determinar si el documento que ha recibido es un documento válido o no.
+Cada vez que al agente se le entregue un documento de x tipo, este se verá encargado de revisar el documento y evaluarlo basado en lo que se escriba en archivos como este.
