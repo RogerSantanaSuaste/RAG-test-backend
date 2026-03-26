@@ -1,0 +1,1 @@
+El acta de nacimiento debe de tener nombre(s), apellido paterno, apellido materno, fecha de nacimiento, lugar de nacimiento, sexo y CURP. Si tu acta de nacimiento no tiene alguno de estos datos o este erróneo no podrás realizar tus trámites con tu acta de nacimiento.
