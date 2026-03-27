@@ -4,3 +4,12 @@ __pycache__/
 venv/
 chroma.db/
 chroma_db/
+
+db/
+*.sqlite3
+
+*.py[cod]
+*$py.class
+
+
+test_loader.py
