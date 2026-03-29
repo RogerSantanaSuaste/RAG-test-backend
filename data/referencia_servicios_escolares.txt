@@ -8,24 +8,24 @@ Banco: Santander Serfin
 Cuenta (CTA): 18000136307
 CLABE Interbancaria: 014691180001363074
 Convenio: 7260
-
+A continuación la lista de costos:
 Lista de Servicios, Costos y Referencias
-Servicio	Monto (MXN)	Referencia Bancaria
-Evaluación Diagnóstica	$750.00	131352076269
-Cuota para Formación Integral	$650.00	131452073243
-Cursos Propedéutico	$500.00	131552075282
-Carta de Terminación de Estudios	$150.00	131652078237
-Constancias de Estudios	$150.00	131752078250
-Constancias de Estudios con Calificaciones	$170.00	131852072282
-Carta de Buena Conducta	$150.00	131952078276
-Historial Académico	$170.00	132052072292
-Reposición de Credencial / Expedición de Credencial Institucional	$150.00	132152078286
-Certificado Parcial de Estudios	$350.00	132252074247
-Duplicado de Certificado de Estudios	$350.00	132352074260
-Trámite de Titulación 30%	$1,170.00	132452073260
-Trámite de Titulación 70%	$2,730.00	132552074286
-Trámite de Titulación 100%	$3,900.00	132652070247
-Inscripción 2026	$3,600.00	132752071273
+Servicio    |	Monto (MXN) |	Referencia Bancaria
+Evaluación Diagnóstica  |	$750.00 |	131352076269
+Cuota para Formación Integral   |	$650.00 |	131452073243
+Cursos Propedéutico |	$500.00 |	131552075282
+Carta de Terminación de Estudios |	$150.00    |	131652078237
+Constancias de Estudios |	$150.00 |	131752078250
+Constancias de Estudios con Calificaciones  |	$170.00 |	131852072282
+Carta de Buena Conducta |	$150.00 |	131952078276
+Historial Académico |	$170.00 |	132052072292
+Reposición de Credencial / Expedición de Credencial Institucional   |	$150.00 |	132152078286
+Certificado Parcial de Estudios |	$350.00 |	132252074247
+Duplicado de Certificado de Estudios    |	$350.00 |	132352074260
+Trámite de Titulación 30%   |	$1,170.00   |	132452073260
+Trámite de Titulación 70%   |	$2,730.00   |	132552074286
+Trámite de Titulación 100%  |	$3,900.00   |	132652070247
+Inscripción 2026    |	$3,600.00   |	132752071273
 
 Instrucciones de Pago y Contacto
 Concepto de Pago: Al realizar transferencias, en el apartado de "Concepto" se deben colocar únicamente los 12 dígitos de la referencia bancaria correspondiente al servicio.

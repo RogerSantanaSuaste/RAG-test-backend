@@ -21,15 +21,15 @@ llm = ChatOpenAI(model="gpt-4o-mini")
 prompt = ChatPromptTemplate.from_template(
     """
     Responde la pregunta usando el siguiente contexto. Si la respuesta no está en el contexto, 
-    di amablemente que no tienes esa información.
+    di amablemente que no tienes la información que se esta solicitando.
 
     Contexto:
     {context}
 
-    Pregunta: 
+    Pregunta:
     {question}
 
-    Instrucción: Responde con amabilidad, pensando en estudiantes universitarios. 
+    Instrucción: Responde con amabilidad, pensando en estudiantes universitarios. Ve directo al grano y evita dejar comentarios extra. Responde usando principalmente la información del contexto, trata de localizar exactamente lo que se te pide.
     No respondas cosas fuera del contexto.
     """
 )

@@ -9,7 +9,7 @@ def build_vectorstore():
 
     if os.path.exists(persist_dir) and os.listdir(persist_dir):
         print("Cargando base de datos ----")
-        verctorstore = Chroma(
+        vectorstore = Chroma(
             persist_directory= persist_dir,
             embedding_function= embeddings
         )
@@ -18,10 +18,11 @@ def build_vectorstore():
 
         chunks = load_text_documents()
 
-        verctorstore = Chroma.from_documents(
+        vectorstore = Chroma.from_documents(
             documents= chunks,
             embedding= embeddings,
             persist_directory= persist_dir
         )
+        
 
-    return verctorstore
+    return vectorstore

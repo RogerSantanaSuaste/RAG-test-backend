@@ -25,20 +25,24 @@ def load_text_documents():
             path = os.path.join(root,file)
 
             if file.endswith(".txt"):
+                print(f"Cargando documento: {path}")
                 loader = TextLoader(path, encoding="utf-8")
             
             elif file.endswith(".pdf"):
+                print(f"Cargando documento: {path}")
                 loader = PyPDFLoader(path)
 
             else:
                 continue
                 
+            print(f"Dividiendo documento: {path}")
             chunks = loader.load_and_split(text_splitter=splitter)
             all_chunks.extend(chunks)
+            print(f"Documento cargado y dividido: {path} - Total chunks: {len(chunks)}")
 
     #for i, chunk in enumerate(chunks):
      #   print(f"\n--- Chunk {i} ---")
       #  print(chunk.page_content)
        # print(chunk.metadata)
 
-    return chunks
+    return all_chunks
